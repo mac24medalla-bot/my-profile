@@ -49,7 +49,7 @@ const projects = [
       <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
 
         <a href="#" class="text-xl font-bold tracking-tight text-slate-900">
-          My<span class="text-blue-600">Portfolio.</span>
+          My<span class="text-blue-600">Portfolio</span>
         </a>
 
         <div class="hidden items-center gap-8 text-sm font-medium md:flex">
@@ -57,7 +57,7 @@ const projects = [
           <a href="#skills" class="text-slate-600 hover:text-blue-600">Skills</a>
           <a href="#experience" class="text-slate-600 hover:text-blue-600">Experience</a>
           <a href="#projects" class="text-slate-600 hover:text-blue-600">Projects</a>
-          <a href="#contact"
+          <a href="#contact"ß
              class="rounded-lg bg-blue-600 px-5 py-2.5 text-white transition hover:bg-blue-700">
             Contact Me
           </a>
@@ -97,7 +97,7 @@ const projects = [
 
         <h1 class="text-5xl font-bold leading-tight tracking-tight text-slate-900 sm:text-6xl">
           Mark Ariel
-          <span class="text-blue-600">Medalla.</span>
+          <span class="text-blue-600">Medalla Jr.</span>
         </h1>
 
         <h2 class="mt-5 text-xl font-medium leading-relaxed text-slate-600">
@@ -124,11 +124,13 @@ const projects = [
         </div>
       </div>
 
-      <div class="flex justify-center">
-        <div class="flex h-72 w-72 items-center justify-center rounded-full bg-blue-50 text-7xl font-bold text-blue-600 ring-8 ring-slate-50 sm:h-80 sm:w-80">
-          <img src="/img/profile.jpg">
-        </div>
-      </div>
+<div class="h-72 w-72 mx-auto overflow-hidden rounded-full bg-blue-50 ring-8 ring-slate-50 sm:h-80 sm:w-80">
+  <img
+    src="/img/mypic.jpeg"
+    alt="Profile Picture"
+    class="h-full w-full rounded-full object-cover"
+  >
+</div>
 
     </section>
 
@@ -271,17 +273,17 @@ const projects = [
         </p>
 
         <a
-          href="mailto:your-email@example.com"
+          href="mailto:mac24medalla@gmail.com.com"
           class="mt-8 inline-block rounded-lg bg-blue-600 px-8 py-3 font-semibold text-white transition hover:bg-blue-700"
         >
-          Send Me an Email
+          mac24medalla@gmail.com
         </a>
       </div>
     </section>
 
     <!-- FOOTER -->
     <footer class="border-t border-slate-200 bg-white px-6 py-8 text-center text-sm text-slate-500">
-      © 2026 Mark Ariel Medalla. All rights reserved.
+      © 2026 Mark Ariel Medalla Jr All rights reserved.
     </footer>
 
   </div>
