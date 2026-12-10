@@ -88,7 +88,7 @@ const projects = [
       <div>
         <div class="mb-6 inline-flex items-center gap-2 rounded-full bg-blue-50 px-4 py-2 text-sm font-medium text-blue-700">
           <span class="h-2 w-2 rounded-full bg-green-500"></span>
-          Software QA Engineer
+          Ready for New Challenges and Opportunities
         </div>
 
         <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">
@@ -264,16 +264,16 @@ const projects = [
         </p>
 
         <h2 class="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">
-          Let's Work Together
+            Got a Vision?
+        <span class="text-blue-600">Let's Bring It to Life.</span>
         </h2>
 
         <p class="mt-5 leading-8 text-slate-500">
-          Have a project, opportunity, or just want to connect?
-          I'd be happy to hear from you.
+        I'm always happy to connect, exchange ideas, and explore opportunities to create something meaningful.
         </p>
 
         <a
-          href="mailto:mac24medalla@gmail.com.com"
+          href="mailto:mac24medalla@gmail.com"
           class="mt-8 inline-block rounded-lg bg-blue-600 px-8 py-3 font-semibold text-white transition hover:bg-blue-700"
         >
           mac24medalla@gmail.com
