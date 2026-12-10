@@ -22,202 +22,230 @@ const skills = [
 const projects = [
   {
     name: 'Messaging Platform',
-    description: 'Quality assurance, testing, and troubleshooting of messaging systems, transactions, and API integrations.',
-    tags: ['QA Testing', 'API Testing', 'SQL']
+    category: 'QUALITY ASSURANCE',
+    description: 'Testing messaging systems, validating API integrations, and troubleshooting transaction issues.',
+    tags: ['QA Testing', 'API', 'SQL']
   },
   {
     name: 'Web Application Testing',
-    description: 'Testing web application functionality, identifying bugs, validating UI, and ensuring system reliability.',
-    tags: ['Manual Testing', 'Regression', 'Bug Tracking']
+    category: 'SOFTWARE TESTING',
+    description: 'Testing application functionality, identifying bugs, and ensuring a consistent user experience.',
+    tags: ['Manual Testing', 'Regression']
   },
   {
     name: 'System Development',
-    description: 'Experience working with Laravel and Vue.js applications, including debugging and feature development.',
+    category: 'WEB DEVELOPMENT',
+    description: 'Working with Laravel and Vue.js applications, including debugging and feature improvements.',
     tags: ['Laravel', 'Vue.js', 'MySQL']
   }
 ]
 </script>
 
 <template>
-  <div class="min-h-screen bg-slate-950 text-white">
+  <div class="min-h-screen bg-white text-slate-800">
 
-    <!-- Navigation -->
-    <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/95 backdrop-blur">
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
       <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
 
-        <a href="#" class="text-xl font-bold text-blue-400">
-          MyPortfolio.
+        <a href="#" class="text-xl font-bold tracking-tight text-slate-900">
+          My<span class="text-blue-600">Portfolio.</span>
         </a>
 
-        <div class="hidden items-center gap-8 md:flex">
-          <a href="#about" class="text-slate-300 hover:text-blue-400">About</a>
-          <a href="#skills" class="text-slate-300 hover:text-blue-400">Skills</a>
-          <a href="#experience" class="text-slate-300 hover:text-blue-400">Experience</a>
-          <a href="#projects" class="text-slate-300 hover:text-blue-400">Projects</a>
-          <a href="#contact" class="rounded-lg bg-blue-600 px-5 py-2 hover:bg-blue-700">
+        <div class="hidden items-center gap-8 text-sm font-medium md:flex">
+          <a href="#about" class="text-slate-600 hover:text-blue-600">About</a>
+          <a href="#skills" class="text-slate-600 hover:text-blue-600">Skills</a>
+          <a href="#experience" class="text-slate-600 hover:text-blue-600">Experience</a>
+          <a href="#projects" class="text-slate-600 hover:text-blue-600">Projects</a>
+          <a href="#contact"
+             class="rounded-lg bg-blue-600 px-5 py-2.5 text-white transition hover:bg-blue-700">
             Contact Me
           </a>
         </div>
 
         <button
           @click="menuOpen = !menuOpen"
-          class="text-2xl md:hidden"
-          aria-label="Toggle navigation"
+          class="rounded-lg border border-slate-200 px-3 py-2 text-xl md:hidden"
+          aria-label="Toggle menu"
           :aria-expanded="menuOpen"
         >
           {{ menuOpen ? '✕' : '☰' }}
         </button>
       </nav>
 
-      <div v-if="menuOpen" class="space-y-4 border-t border-white/10 px-6 py-5 md:hidden">
+      <div v-if="menuOpen" class="space-y-4 border-t border-slate-100 bg-white px-6 py-5 md:hidden">
         <a @click="menuOpen = false" href="#about" class="block">About</a>
         <a @click="menuOpen = false" href="#skills" class="block">Skills</a>
         <a @click="menuOpen = false" href="#experience" class="block">Experience</a>
         <a @click="menuOpen = false" href="#projects" class="block">Projects</a>
-        <a @click="menuOpen = false" href="#contact" class="block text-blue-400">Contact Me</a>
+        <a @click="menuOpen = false" href="#contact" class="block font-semibold text-blue-600">Contact Me</a>
       </div>
     </header>
 
-    <!-- Hero -->
-    <section class="mx-auto flex min-h-[80vh] max-w-6xl flex-col items-center justify-center gap-12 px-6 py-20 md:flex-row">
+    <!-- HERO -->
+    <section class="mx-auto grid min-h-[650px] max-w-6xl items-center gap-12 px-6 py-24 md:grid-cols-2">
 
-      <div class="flex-1 text-center md:text-left">
-        <p class="mb-4 font-semibold tracking-widest text-blue-400">
-          HELLO, I'M
+      <div>
+        <div class="mb-6 inline-flex items-center gap-2 rounded-full bg-blue-50 px-4 py-2 text-sm font-medium text-blue-700">
+          <span class="h-2 w-2 rounded-full bg-green-500"></span>
+          Software QA Engineer
+        </div>
+
+        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">
+          Hello, I'm
         </p>
 
-        <h1 class="text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
+        <h1 class="text-5xl font-bold leading-tight tracking-tight text-slate-900 sm:text-6xl">
           Mark Ariel
-          <span class="text-blue-500">Medalla</span>
+          <span class="text-blue-600">Medalla.</span>
         </h1>
 
-        <h2 class="mt-5 text-xl font-semibold text-slate-300 sm:text-2xl">
+        <h2 class="mt-5 text-xl font-medium leading-relaxed text-slate-600">
           Software QA Engineer & Technical Support Specialist
         </h2>
 
-        <p class="mt-6 max-w-xl leading-7 text-slate-400">
-          Passionate about software quality, problem-solving,
-          system reliability, and building better user experiences.
-          I enjoy finding solutions and making applications work better.
+        <p class="mt-6 max-w-xl leading-8 text-slate-500">
+          Passionate about software quality, problem-solving, and
+          building reliable digital experiences. I enjoy identifying
+          issues, improving applications, and helping teams deliver
+          better software.
         </p>
 
-        <div class="mt-8 flex flex-wrap justify-center gap-4 md:justify-start">
-          <a href="#projects" class="rounded-lg bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-700">
-            View My Work
+        <div class="mt-9 flex flex-wrap gap-4">
+          <a href="#projects"
+             class="rounded-lg bg-blue-600 px-7 py-3 font-semibold text-white shadow-sm transition hover:bg-blue-700">
+            View Projects
           </a>
 
-          <a href="#contact" class="rounded-lg border border-slate-600 px-6 py-3 font-semibold hover:bg-slate-800">
+          <a href="#contact"
+             class="rounded-lg border border-slate-300 px-7 py-3 font-semibold text-slate-700 transition hover:border-blue-600 hover:text-blue-600">
             Contact Me
           </a>
         </div>
       </div>
 
-      <div class="flex flex-1 justify-center">
-        <div class="flex h-64 w-64 items-center justify-center rounded-full border-4 border-blue-500 bg-slate-800 text-7xl shadow-2xl shadow-blue-500/20 sm:h-80 sm:w-80">
-          FM
+      <div class="flex justify-center">
+        <div class="flex h-72 w-72 items-center justify-center rounded-full bg-blue-50 text-7xl font-bold text-blue-600 ring-8 ring-slate-50 sm:h-80 sm:w-80">
+          <img src="/img/profile.jpg">
         </div>
       </div>
 
     </section>
 
-    <!-- About -->
-    <section id="about" class="bg-slate-900 px-6 py-24">
+    <!-- ABOUT -->
+    <section id="about" class="scroll-mt-24 bg-slate-50 px-6 py-24">
       <div class="mx-auto max-w-6xl">
-        <h2 class="text-3xl font-bold sm:text-4xl">
-          About <span class="text-blue-400">Me</span>
+        <p class="text-sm font-semibold uppercase tracking-widest text-blue-600">
+          Get to know me
+        </p>
+
+        <h2 class="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">
+          About Me
         </h2>
 
-        <div class="mt-8 max-w-3xl leading-8 text-slate-400">
+        <p class="mt-7 max-w-3xl text-lg leading-9 text-slate-600">
           I am a Software Quality Assurance Engineer and Technical
           Support Specialist with experience in software testing,
-          troubleshooting, database management, and web application
+          troubleshooting, database validation, and web application
           development.
 
-          <br /><br />
-
-          My goal is to help deliver reliable software by identifying
-          issues, improving system functionality, and collaborating
-          with development teams.
-        </div>
+          My focus is on delivering reliable software, identifying
+          potential issues, and collaborating with development teams
+          to improve application performance and user experience.
+        </p>
       </div>
     </section>
 
-    <!-- Skills -->
-    <section id="skills" class="mx-auto max-w-6xl px-6 py-24">
-      <h2 class="text-3xl font-bold sm:text-4xl">
-        Technical <span class="text-blue-400">Skills</span>
+    <!-- SKILLS -->
+    <section id="skills" class="scroll-mt-24 mx-auto max-w-6xl px-6 py-24">
+      <p class="text-sm font-semibold uppercase tracking-widest text-blue-600">
+        What I work with
+      </p>
+
+      <h2 class="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">
+        Technical Skills
       </h2>
 
       <div class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
         <div
           v-for="skill in skills"
           :key="skill"
-          class="rounded-xl border border-slate-700 bg-slate-900 p-5 text-center text-sm font-medium text-slate-200 transition hover:-translate-y-1 hover:border-blue-500"
+          class="rounded-xl border border-slate-200 bg-white p-5 text-center text-sm font-semibold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50"
         >
           {{ skill }}
         </div>
       </div>
     </section>
 
-    <!-- Experience -->
-    <section id="experience" class="bg-slate-900 px-6 py-24">
+    <!-- EXPERIENCE -->
+    <section id="experience" class="scroll-mt-24 bg-slate-50 px-6 py-24">
       <div class="mx-auto max-w-6xl">
-        <h2 class="text-3xl font-bold sm:text-4xl">
-          Work <span class="text-blue-400">Experience</span>
+        <p class="text-sm font-semibold uppercase tracking-widest text-blue-600">
+          My professional journey
+        </p>
+
+        <h2 class="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">
+          Work Experience
         </h2>
 
-        <div class="mt-10 max-w-3xl rounded-xl border border-slate-700 bg-slate-950 p-6 sm:p-8">
-          <p class="text-sm font-semibold text-blue-400">
+        <div class="mt-10 max-w-3xl rounded-xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9">
+          <span class="text-sm font-semibold text-blue-600">
             IT INDUSTRY
-          </p>
+          </span>
 
-          <h3 class="mt-3 text-xl font-bold">
+          <h3 class="mt-4 text-xl font-bold text-slate-900">
             Software QA Engineer & Technical Support Specialist
           </h3>
 
-          <p class="mt-2 text-slate-400">
+          <p class="mt-2 text-sm font-medium text-slate-500">
             ITEXMO
           </p>
 
-          <ul class="mt-6 list-disc space-y-3 pl-5 leading-7 text-slate-400">
-            <li>Perform manual and regression testing of web applications.</li>
-            <li>Identify, document, and report software bugs.</li>
-            <li>Validate API requests, responses, and system integrations.</li>
-            <li>Perform SQL queries and database validation.</li>
-            <li>Troubleshoot software and technical issues.</li>
-            <li>Coordinate with developers to resolve reported issues.</li>
+          <ul class="mt-7 space-y-4 text-sm leading-7 text-slate-600">
+            <li>• Perform manual and regression testing of web applications.</li>
+            <li>• Identify, document, and report software bugs.</li>
+            <li>• Validate API requests, responses, and integrations.</li>
+            <li>• Perform SQL queries and database validation.</li>
+            <li>• Troubleshoot software and technical issues.</li>
+            <li>• Collaborate with developers to resolve reported issues.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="mx-auto max-w-6xl px-6 py-24">
-      <h2 class="text-3xl font-bold sm:text-4xl">
-        My <span class="text-blue-400">Projects</span>
+    <!-- PROJECTS -->
+    <section id="projects" class="scroll-mt-24 mx-auto max-w-6xl px-6 py-24">
+      <p class="text-sm font-semibold uppercase tracking-widest text-blue-600">
+        Selected work
+      </p>
+
+      <h2 class="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">
+        Featured Projects
       </h2>
 
       <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         <article
           v-for="project in projects"
           :key="project.name"
-          class="rounded-xl border border-slate-700 bg-slate-900 p-6 transition hover:-translate-y-2 hover:border-blue-500"
+          class="rounded-xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg"
         >
-          <div class="mb-5 text-3xl text-blue-400">⌘</div>
+          <span class="text-xs font-bold tracking-widest text-blue-600">
+            {{ project.category }}
+          </span>
 
-          <h3 class="text-xl font-bold">
+          <h3 class="mt-5 text-xl font-bold text-slate-900">
             {{ project.name }}
           </h3>
 
-          <p class="mt-4 text-sm leading-7 text-slate-400">
+          <p class="mt-4 text-sm leading-7 text-slate-500">
             {{ project.description }}
           </p>
 
-          <div class="mt-6 flex flex-wrap gap-2">
+          <div class="mt-7 flex flex-wrap gap-2">
             <span
               v-for="tag in project.tags"
               :key="tag"
-              class="rounded-full bg-blue-500/10 px-3 py-1 text-xs text-blue-400"
+              class="rounded-md bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-600"
             >
               {{ tag }}
             </span>
@@ -226,28 +254,34 @@ const projects = [
       </div>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="bg-slate-900 px-6 py-24 text-center">
-      <h2 class="text-3xl font-bold sm:text-4xl">
-        Let's Work <span class="text-blue-400">Together</span>
-      </h2>
+    <!-- CONTACT -->
+    <section id="contact" class="scroll-mt-24 bg-slate-50 px-6 py-24 text-center">
+      <div class="mx-auto max-w-2xl">
+        <p class="text-sm font-semibold uppercase tracking-widest text-blue-600">
+          Get in touch
+        </p>
 
-      <p class="mx-auto mt-5 max-w-xl text-slate-400">
-        Interested in working together or discussing a project?
-        Feel free to get in touch.
-      </p>
+        <h2 class="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">
+          Let's Work Together
+        </h2>
 
-      <a
-        href="mailto:your-email@example.com"
-        class="mt-8 inline-block rounded-lg bg-blue-600 px-8 py-3 font-semibold hover:bg-blue-700"
-      >
-        Send Me an Email
-      </a>
+        <p class="mt-5 leading-8 text-slate-500">
+          Have a project, opportunity, or just want to connect?
+          I'd be happy to hear from you.
+        </p>
+
+        <a
+          href="mailto:your-email@example.com"
+          class="mt-8 inline-block rounded-lg bg-blue-600 px-8 py-3 font-semibold text-white transition hover:bg-blue-700"
+        >
+          Send Me an Email
+        </a>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="border-t border-white/10 px-6 py-8 text-center text-sm text-slate-500">
-      © 2026 MyPortfolio. All rights reserved.
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-200 bg-white px-6 py-8 text-center text-sm text-slate-500">
+      © 2026 Mark Ariel Medalla. All rights reserved.
     </footer>
 
   </div>
