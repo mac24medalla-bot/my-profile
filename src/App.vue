@@ -297,7 +297,7 @@ const projects = [
 
   <!-- LinkedIn Icon -->
   <a
-    href="https://www.linkedin.com/mac-medalla-43b323335?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    href="https://www.linkedin.com/in/mac-medalla-43b323335/"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Visit my LinkedIn profile"
